@@ -9,6 +9,6 @@ shovill-latest.sif        R1_001.fq.gz        R2_001.fq.gz
 
 Then all you have to do to run the shovill container is:
 ```
-singularity exec shovill-test.sif shovill --cpus 4 --R1 R1_001.fq.gz --R2 R2_001.fq.gz --outdir shovill
+singularity exec shovill-latest.sif shovill --cpus 4 --R1 R1_001.fq.gz --R2 R2_001.fq.gz --outdir shovill
 ```
 and the output from shovill will be saved in `$(pwd)/shovill`
