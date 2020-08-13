@@ -1,5 +1,3 @@
-# Trimgalore
-
 To download the latest trimgalore image from Singularity Hub:
 ```
 singularity pull --name trimgalore-latest.sif shub://annacprice/containerCI-test:trimgalore-latest
