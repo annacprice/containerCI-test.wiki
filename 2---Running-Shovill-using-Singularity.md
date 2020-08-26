@@ -1,3 +1,8 @@
+Use the `scripts/singularity_download.sh` script to download and build all the singularity images associated with this repo. Alternatively to download just the latest version of the shovill image:
+```
+singularity pull --name shovill-latest.sif docker://annacprice/shovill:latest
+```
+
 Singularity automatically binds your current working directory to the container. So if your current working directory contains the .sif image and the reads you want to assemble:
 ```
 shovill-latest.sif        R1_001.fq.gz        R2_001.fq.gz
