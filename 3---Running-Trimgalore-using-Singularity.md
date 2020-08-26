@@ -1,3 +1,8 @@
+Use the `scripts/singularity_download.sh` script to download and build all the singularity images associated with this repo. Alternatively to download just the latest version of the trimgalore image:
+```
+singularity pull --name trimgalore-latest.sif docker://annacprice/trimgalore:latest
+```
+
 Singularity automatically binds your current working directory to the container. So if your current working directory contains the .sif image and the reads you want to trim:
 ```
 trimgalore-latest.sif        R1_001.fastq.gz        R2_001.fastq.gz
@@ -12,10 +17,9 @@ If you want to run the trimgalore container for several pairs of reads, then you
 ```
 #!/bin/bash
 
-for file1 in *R1*fastq.gz
-do
-file2=${file1/R1/R2}
-trim_galore --fastqc --paired $file1 $file2
+for file1 in *R1*fastq.gz; do
+  file2=${file1/R1/R2}
+  trim_galore --fastqc --paired $file1 $file2
 done
 ```
 and then run the bash script with the trimgalore container:
