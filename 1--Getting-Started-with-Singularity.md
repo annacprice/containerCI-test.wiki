@@ -2,6 +2,13 @@ Singularity is a container engine which can be used to deploy software packages 
 
 Singularity automatically binds the current working directory to the container for ease of running.
 
+## Downloading the Images with Singularity
+To download all the latest images associated with this repo for singularity:
+```
+wget https://raw.githubusercontent.com/annacprice/containerCI-test/master/scripts/singularity_download.sh
+./singularity_download.sh
+```
+ 
 ## Useful Definitions
 ### Singularity recipe
 
