@@ -1,4 +1,4 @@
-Use the `scripts/singularity_download.sh` script to download and build all the singularity images associated with this repo. Alternatively to download just the latest version of the shovill image:
+Use the `scripts/singularity_download.sh` script to download and build all the singularity images associated with this repo. Alternatively, to just download the latest version of the shovill image:
 ```
 singularity pull --name shovill-latest.sif docker://annacprice/shovill:latest
 ```
