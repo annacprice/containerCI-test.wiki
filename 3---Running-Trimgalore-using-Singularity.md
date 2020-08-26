@@ -1,4 +1,4 @@
-Use the `scripts/singularity_download.sh` script to download and build all the singularity images associated with this repo. Alternatively to download just the latest version of the trimgalore image:
+Use the `scripts/singularity_download.sh` script to download and build all the singularity images associated with this repo. Alternatively, to just download the latest version of the trimgalore image:
 ```
 singularity pull --name trimgalore-latest.sif docker://annacprice/trimgalore:latest
 ```
