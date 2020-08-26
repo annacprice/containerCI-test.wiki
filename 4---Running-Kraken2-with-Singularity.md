@@ -9,4 +9,4 @@ singularity exec kraken2-latest.sif kraken2 --db path/to/database/minikraken2_v1
 ```
 specifying the path to the kraken2 database and the reads you want to classify.
 
-The output report from kraken2 `kraken_report.txt` is saved as in the current working directory.
+The output report from kraken2 `kraken_report.txt` is saved in the current working directory.
