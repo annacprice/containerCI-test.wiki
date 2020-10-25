@@ -13,3 +13,8 @@ Then all you have to do to run the shovill container is:
 singularity exec shovill-latest.sif shovill --cpus 4 --R1 R1_001.fq.gz --R2 R2_001.fq.gz --outdir shovill
 ```
 and the output from shovill will be saved in `$(pwd)/shovill`
+
+You can also use 'nohup &' to run the container in the background
+```
+nohup singularity exec shovill-latest.sif shovill --cpus 4 --R1 R1_001.fq.gz --R2 R2_001.fq.gz --outdir shovill &
+```
